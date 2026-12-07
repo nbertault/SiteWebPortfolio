@@ -23,6 +23,7 @@ export const SOURCES = {
   'pages.projets': 'pages/projets.json',
   'pages.parcours': 'pages/parcours.json',
   'pages.apports': 'pages/apports.json',
+  'pages.confidentialite': 'pages/confidentialite.json',
 };
 
 const MEMORY = 'i18n/en.json';

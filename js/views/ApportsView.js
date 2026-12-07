@@ -75,7 +75,7 @@ export class ApportsView extends SubPageView {
         <div class="chips">${chips}</div>
         <div class="cvs__actions">
           <a class="btn" href="cv.html">${ui.cvView[lang]}</a>
-          <a class="btn btn--ghost" href="${cv.pdf}" download="${cv.pdfName}">${ui.cvDownload[lang]}</a>
+          <a class="btn btn--ghost" href="${cv.pdf}" download="${cv.pdfName}" data-track="cv_download" data-track-format="pdf">${ui.cvDownload[lang]}</a>
         </div>
       </div>
     </section>`;

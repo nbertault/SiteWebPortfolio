@@ -28,3 +28,11 @@ Le site n'utilise plus `data/content.json` : chaque page charge uniquement les f
 | CV | `cv.json` |
 
 Les `{ "$include": "fichier.json" }` sont résolus au chargement. Les textes sont écrits en français ; l'anglais vient de `data/i18n/en.json`, ou est traduit automatiquement à la demande (voir `tools/traduire.html` pour mettre ce fichier à jour).
+
+## Statistiques
+
+Un tableau de bord privé est disponible sur `/statistiques.html`. Il se connecte avec Google OAuth et lit la propriété Google Analytics 4 directement depuis le navigateur, sans serveur ni secret embarqué. La configuration (Property ID, ID client OAuth) se fait dans `data/site.json` ; le guide complet est dans [`docs/analytics.md`](docs/analytics.md).
+
+La page est exclue des moteurs de recherche et n'est pas liée depuis la navigation.
+
+Le suivi des visites (GA4 `gtag`) est intégré : il ne se charge qu'après acceptation du bandeau de consentement, et reste inactif tant que `analytics.enabled` vaut `false` ou que le `measurementId` est vide. Un lien **Confidentialité** et un bouton **Cookies** (pour changer d'avis) sont présents dans le pied de page ; la page [`confidentialite.html`](confidentialite.html) détaille la mesure d'audience.

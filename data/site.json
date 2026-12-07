@@ -1,1 +1,10 @@
-{ "name": "Nolhan" }
+{
+  "name": "Nolhan",
+  "analytics": {
+    "enabled": true,
+    "measurementId": "G-E3RVKJ7ZB6",
+    "propertyId": "567725454",
+    "oauthClientId": "49326422877-90dtsq7rs9t67i4avcincs1d9n6qv2lh.apps.googleusercontent.com",
+    "domains": ["nbertault.github.io"]
+  }
+}

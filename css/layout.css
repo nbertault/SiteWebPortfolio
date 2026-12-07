@@ -35,6 +35,25 @@ main{position:relative;z-index:2}
 .hero__text{width:min(44%,540px)}
 .site-footer{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between;align-items:center;padding:28px 6vw calc(28px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:3px solid var(--accent);font-size:14px;color:var(--mut)}
 .site-footer a{color:var(--fg);margin-right:18px;text-decoration:none;font-weight:600}.site-footer a:hover{color:var(--accent)}
+.footer__legal{display:flex;align-items:center;gap:18px}
+.footer__legal a{margin:0}
+.footer__link{padding:0;border:0;background:none;color:var(--fg);font:600 14px inherit;cursor:pointer}
+.footer__link:hover{color:var(--accent)}
+/* Bouton secondaire commun (refus, actions discrètes) */
+.btn--ghost{background:transparent;color:var(--fg);border:2px solid color-mix(in srgb,var(--accent) 75%,transparent);padding:9px 22px;transition:background .25s,color .25s}
+.btn--ghost:hover{background:var(--accent);color:#fff}
+/* Bandeau de consentement (mesure d'audience) */
+.consent{position:fixed;left:clamp(14px,3vw,32px);right:clamp(14px,3vw,32px);bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:60;display:flex;gap:18px 26px;align-items:center;justify-content:space-between;flex-wrap:wrap;max-width:1120px;margin:0 auto;padding:18px 22px;border-radius:18px;background:var(--card);color:var(--fg);border:1px solid color-mix(in srgb,var(--fg) 12%,transparent);box-shadow:0 24px 60px -28px #0009;animation:consent-in .35s ease}
+.consent__txt{max-width:66ch}
+.consent__txt b{display:block;margin-bottom:4px;font-size:15px}
+.consent__txt p{margin:0;color:var(--mut);font-size:13.5px;line-height:1.55}
+.consent__actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.consent__actions .btn{padding:9px 20px;font-size:14px}
+.consent__more{color:var(--mut);font-size:13px;font-weight:600;text-decoration:underline}
+.consent__more:hover{color:var(--accent)}
+@keyframes consent-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(max-width:700px){.consent{flex-direction:column;align-items:stretch;gap:14px}.consent__actions{justify-content:flex-end}}
+@media(prefers-reduced-motion:reduce){.consent{animation:none}}
 
 @media(max-width:800px){.hero__text{width:100%;background:color-mix(in srgb,var(--bg) 78%,transparent);padding:20px;border-radius:16px}
 .site-header{grid-template-columns:1fr auto;gap:10px 12px}.nav{grid-column:1/-1;grid-row:2;gap:10px;justify-content:space-between}.nav a{font-size:14.5px;padding-inline:0}}

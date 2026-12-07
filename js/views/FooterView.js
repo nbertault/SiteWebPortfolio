@@ -5,7 +5,11 @@ export class FooterView extends View {
   static data = ['contact', 'ui'];   // fichiers JSON lus par cette vue (voir ContentModel.SOURCES)
   template({ content, lang }) {
     const { contact, ui } = content.data;
-    return `<div><a href="${contact.linkedin}">LinkedIn</a><a href="${contact.github}">GitHub</a><a href="mailto:${contact.email}">Email</a></div>
+    return `<div><a href="${contact.linkedin}" target="_blank" rel="noopener" data-track="social_click" data-track-network="linkedin">LinkedIn</a><a href="${contact.github}" target="_blank" rel="noopener" data-track="social_click" data-track-network="github">GitHub</a><a href="mailto:${contact.email}" data-track="contact_click" data-track-method="email">Email</a></div>
+      <div class="footer__legal">
+        <a href="confidentialite.html">${ui.privacy[lang]}</a>
+        <button type="button" class="footer__link" data-action="consent">${ui.cookies[lang]}</button>
+      </div>
       <span>${ui.footer[lang]}</span>`;
   }
 }

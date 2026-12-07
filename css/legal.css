@@ -1,0 +1,20 @@
+/* Page confidentialité : texte long, sections en cartes. */
+.legal{max-width:940px;margin:0 auto;padding:calc(var(--header-h,110px) + 40px) clamp(20px,6vw,72px) 90px}
+.legal__back{display:inline-block;margin-bottom:22px;color:var(--mut);font-weight:700;font-size:14px;text-decoration:none}
+.legal__back:hover{color:var(--accent)}
+.legal__head h1{font-size:clamp(34px,5vw,56px);margin-bottom:.25em}
+.legal__intro{max-width:72ch;color:var(--mut);font-size:17px;line-height:1.7}
+.legal__sections{display:grid;gap:16px;margin-top:34px}
+.legal__section{background:var(--card);border:1px solid color-mix(in srgb,var(--fg) 9%,transparent);border-radius:18px;padding:24px;box-shadow:0 20px 46px -42px #0008}
+.legal__section .eyebrow{display:block;margin-bottom:8px}
+.legal__section h2{font-size:20px;margin-bottom:.4em}
+.legal__section p{margin:0;color:var(--mut);line-height:1.75;font-size:15px}
+.legal__manage{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:24px;padding:20px 22px;border-radius:18px;background:color-mix(in srgb,var(--accent) 6%,var(--card));border:1px solid color-mix(in srgb,var(--accent) 20%,transparent)}
+.legal__manage p{margin:0;max-width:62ch;color:var(--mut);font-size:14px;line-height:1.6}
+.legal__manage .btn{white-space:nowrap}
+
+@media(max-width:700px){
+  .legal{padding-top:calc(var(--header-h,120px) + 22px)}
+  .legal__section{padding:18px}
+  .legal__manage{align-items:flex-start}
+}

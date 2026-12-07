@@ -59,5 +59,13 @@
   "keyFigures": { "fr": "Chiffres clés" },
   "apEyebrow": { "fr": "04 · 24 HEURES DU MANS" },
   "apCount": { "fr": "5 secteurs · 5 apports" },
-  "apMapLabel": { "fr": "Circuit de la Sarthe" }
+  "apMapLabel": { "fr": "Circuit de la Sarthe" },
+  "cookies": { "fr": "Cookies" },
+  "privacy": { "fr": "Confidentialité" },
+  "consentTitle": { "fr": "Mesure d’audience" },
+  "consentText": { "fr": "J’utilise Google Analytics pour savoir quelles pages sont consultées et améliorer le site. Aucun cookie de mesure n’est déposé avant votre accord." },
+  "consentAccept": { "fr": "Accepter" },
+  "consentRefuse": { "fr": "Refuser" },
+  "consentMore": { "fr": "En savoir plus" },
+  "backHome": { "fr": "← Retour à l’accueil" }
 }

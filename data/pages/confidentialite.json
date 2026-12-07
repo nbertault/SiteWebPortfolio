@@ -1,0 +1,38 @@
+{
+  "title": { "fr": "Confidentialité & cookies" },
+  "intro": {
+    "fr": "Ce site est un portfolio personnel. Il ne collecte aucune donnée personnelle à des fins publicitaires. La mesure d’audience est facultative et activée uniquement après votre accord."
+  },
+  "sections": [
+    {
+      "title": { "fr": "Mesure d’audience" },
+      "text": {
+        "fr": "Lorsque vous acceptez, Google Analytics 4 est chargé pour compter les visites, les pages consultées, les sources de trafic, les pays et les appareils. Google anonymise les adresses IP. Les données sont conservées 14 mois. Aucun signal publicitaire ni personnalisation des annonces n’est activé."
+      }
+    },
+    {
+      "title": { "fr": "Cookies" },
+      "text": {
+        "fr": "Si vous refusez, aucun script Google Analytics n’est chargé et aucun cookie de mesure n’est déposé. Si vous acceptez, Google peut déposer les cookies _ga et _ga_* pour distinguer les visiteurs. Vous pouvez changer d’avis à tout moment avec le lien « Cookies » en bas de page."
+      }
+    },
+    {
+      "title": { "fr": "Tableau de bord privé" },
+      "text": {
+        "fr": "La page /statistiques.html permet au propriétaire du site de consulter les statistiques. Elle utilise la connexion Google OAuth : le jeton d’accès reste en mémoire et expire après une heure. Aucun mot de passe n’est stocké par le site."
+      }
+    },
+    {
+      "title": { "fr": "Vos droits" },
+      "text": {
+        "fr": "Vous pouvez demander l’accès, la rectification ou la suppression des données vous concernant, et vous opposer à la mesure d’audience. Pour toute demande, écrivez à bertaulnolhan@gmail.com. Vous pouvez également saisir la CNIL (cnil.fr)."
+      }
+    },
+    {
+      "title": { "fr": "Hébergement" },
+      "text": {
+        "fr": "Le site est hébergé par GitHub Pages. Google Analytics et Google Identity Services sont fournis par Google. Ces services peuvent traiter des données techniques (adresse IP, navigateur) pour fournir leurs fonctionnalités."
+      }
+    }
+  ]
+}

@@ -81,9 +81,9 @@ export class HomeView extends View {
           <section class="race-panel">
             <div class="race-panel__label"><span>01 / ${ct.channels[lang]}</span><span>${profile.location[lang]}</span></div>
             <div class="race-panel__rows">
-              <article class="race-row"><span class="race-row__index">01</span><div><h4><a href="mailto:${links.email}">${links.email}</a></h4><p>EMAIL</p></div></article>
-              <article class="race-row"><span class="race-row__index">02</span><div><h4><a href="${links.linkedin}" target="_blank" rel="noopener">LinkedIn</a></h4><p>${ct.linkedinLabel[lang]}</p></div></article>
-              <article class="race-row"><span class="race-row__index">03</span><div><h4><a href="${links.github}" target="_blank" rel="noopener">GitHub</a></h4><p>${ct.githubLabel[lang]}</p></div></article>
+              <article class="race-row"><span class="race-row__index">01</span><div><h4><a href="mailto:${links.email}" data-track="contact_click" data-track-method="email">${links.email}</a></h4><p>EMAIL</p></div></article>
+              <article class="race-row"><span class="race-row__index">02</span><div><h4><a href="${links.linkedin}" target="_blank" rel="noopener" data-track="contact_click" data-track-method="linkedin">LinkedIn</a></h4><p>${ct.linkedinLabel[lang]}</p></div></article>
+              <article class="race-row"><span class="race-row__index">03</span><div><h4><a href="${links.github}" target="_blank" rel="noopener" data-track="contact_click" data-track-method="github">GitHub</a></h4><p>${ct.githubLabel[lang]}</p></div></article>
             </div>
           </section>
           <section class="race-panel race-panel--form">
