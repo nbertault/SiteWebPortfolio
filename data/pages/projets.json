@@ -6,6 +6,7 @@
     { "$include": "projets/station-meteo.json" },
     { "$include": "projets/volant-sim.json" },
     { "$include": "projets/flotte-robots.json" },
-    { "$include": "projets/drone.json" }
+    { "$include": "projets/drone.json" },
+    { "$include": "projets/association-automobile-etudiante.json" }
   ]
 }

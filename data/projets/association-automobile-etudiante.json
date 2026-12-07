@@ -1,0 +1,31 @@
+{
+  "slug": "association-automobile-etudiante",
+  "page": "projet-association-automobile.html",
+  "title": { "fr": "Association automobile étudiante" },
+  "text": {
+    "fr": "Présentation d'une association étudiante.'"
+  },
+  "meta": { "fr": "ERA" },
+  "icon": "wheel",
+  "image": "assets/Images/Projets/ERA/LogoERAVectoriel.svg",
+  "state": "wip",
+  "tags": [{ "fr": "Association" }, { "fr": "Automobile" }, { "fr": "Passionnés" }],
+  "sectors": [{ "weeks": null }, { "weeks": null }, { "weeks": null }],
+  "lead": { "fr": "Association automobile étudiante, mettre un pied dans le cokpit." },
+  "facts": [
+    { "value": { "fr":"Association"}, "unit": { "fr": "100% Étudiante" } },
+    { "value": { "fr": "Automobile"}, "unit": { "fr": "Sport automobile" } },
+    { "value": { "fr": "Tous les horizons" }, "unit": { "fr": "Étudiants dans tous les domaines" } }
+  ],
+  "blocks": [{
+      "sector": 0,
+      "kicker": { "fr": "L'IDÉE" },
+      "title": { "fr": "Association étudiante" },
+      "text": {
+        "fr": "L'objectif principal de cette association est de regrouper des étuidiants passionnés d'automobile provenant de tous les horizons afin de leur offrir une expérience dans le sport automobile."
+      },
+      "visual": "Logo ERA",
+      "image": "assets/Images/Projets/ERA/LogoERAVectoriel.svg",
+      "caption": { "fr": "Logo" }
+    }]
+}

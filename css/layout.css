@@ -33,10 +33,11 @@
 main{position:relative;z-index:2}
 .hero{min-height:100vh;display:flex;align-items:center;justify-content:flex-end;padding:calc(var(--header-h,110px) + 24px) 6vw 40px}
 .hero__text{width:min(44%,540px)}
-.site-footer{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between;align-items:center;padding:28px 6vw calc(28px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:3px solid var(--accent);font-size:14px;color:var(--mut)}
-.site-footer a{color:var(--fg);margin-right:18px;text-decoration:none;font-weight:600}.site-footer a:hover{color:var(--accent)}
-.footer__legal{display:flex;align-items:center;gap:18px}
-.footer__legal a{margin:0}
+.site-footer{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px 28px;align-items:center;padding:28px 6vw calc(28px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:3px solid var(--accent);font-size:14px;color:var(--mut)}
+.site-footer a{color:var(--fg);text-decoration:none;font-weight:600}.site-footer a:hover{color:var(--accent)}
+.footer__social{display:flex;align-items:center;gap:18px}
+.footer__legal{display:flex;align-items:center;justify-content:center;gap:18px}
+.footer__copy{justify-self:end;text-align:right;max-width:46ch}
 .footer__link{padding:0;border:0;background:none;color:var(--fg);font:600 14px inherit;cursor:pointer}
 .footer__link:hover{color:var(--accent)}
 /* Bouton secondaire commun (refus, actions discrètes) */
@@ -56,4 +57,5 @@ main{position:relative;z-index:2}
 @media(prefers-reduced-motion:reduce){.consent{animation:none}}
 
 @media(max-width:800px){.hero__text{width:100%;background:color-mix(in srgb,var(--bg) 78%,transparent);padding:20px;border-radius:16px}
+.site-footer{grid-template-columns:1fr;text-align:center;gap:14px}.footer__social,.footer__legal{flex-wrap:wrap;justify-content:center}.footer__copy{justify-self:center;text-align:center;max-width:none}
 .site-header{grid-template-columns:1fr auto;gap:10px 12px}.nav{grid-column:1/-1;grid-row:2;gap:10px;justify-content:space-between}.nav a{font-size:14.5px;padding-inline:0}}
