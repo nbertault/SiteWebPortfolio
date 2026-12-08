@@ -7,7 +7,6 @@
   },
   "meta": { "fr": "Projet académique · Concours Dassault · Conception" },
   "icon": "drone",
-  "image": null,
   "state": "wip",
   "tags": [{ "fr": "Drone VTOL" }, { "fr": "Concours Dassault" }],
   "sectors": [{ "weeks": null }, { "weeks": null }, { "weeks": null }],

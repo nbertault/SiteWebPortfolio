@@ -6,8 +6,7 @@
     "fr": "Présentation d'une association étudiante.'"
   },
   "meta": { "fr": "ERA" },
-  "icon": "wheel",
-  "image": "assets/Images/Projets/ERA/LogoERAVectoriel.svg",
+  "icon": "racecar",
   "state": "wip",
   "tags": [{ "fr": "Association" }, { "fr": "Automobile" }, { "fr": "Passionnés" }],
   "sectors": [{ "weeks": null }, { "weeks": null }, { "weeks": null }],

@@ -6,8 +6,7 @@
     "fr": "Étude et réalisation d'un PowerPack pour l'embarquer au sein de trains miniatures."
   },
   "meta": { "fr": "Projet professionnel · Conception" },
-  "icon": "drone",
-  "image": "assets/Images/Projets/PowerPack/StayAlive.png",
+  "icon": "power",
   "state": "done",
   "tags": [{ "fr": "Embarqué" }, { "fr": "Train miniature" }, { "fr": "Système d'alimenation" }],
   "sectors": [{ "weeks": 1 }, { "weeks": 2 }, { "weeks": 1 }],
