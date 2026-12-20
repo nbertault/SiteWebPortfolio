@@ -47,6 +47,69 @@ export class ProjetDetailView extends SubPageView {
   static data = ['ui', 'pages.projets'];   // fichiers JSON lus par cette vue (voir ContentModel.SOURCES)
   constructor(root, bg) { super(root, bg, 'projets', ''); }
 
+  render(state) {
+    super.render(state);
+    this.bindProjectSelect();
+  }
+
+  /** Ouvre / ferme la liste déroulante de projet (clavier, clic extérieur, Échap). */
+  bindProjectSelect() {
+    const box = this.root.querySelector('[data-px-select]');
+    if (!box) return;
+    const btn = box.querySelector('.px-switch__btn');
+    const menu = box.querySelector('.px-switch__menu');
+    const opts = [...box.querySelectorAll('.px-switch__opt')];
+
+    const setOpen = (open, focus = true) => {
+      box.classList.toggle('is-open', open);
+      btn.setAttribute('aria-expanded', String(open));
+      menu.hidden = !open;
+      if (open && focus) {
+        (opts.find((o) => o.getAttribute('aria-selected') === 'true') || opts[0])?.focus();
+      }
+    };
+
+    btn.addEventListener('click', () => setOpen(menu.hidden));
+    btn.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        e.preventDefault();
+        setOpen(true);
+      }
+    });
+
+    box.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !menu.hidden) {
+        e.preventDefault();
+        setOpen(false, false);
+        btn.focus();
+        return;
+      }
+      if (menu.hidden) return;
+      const idx = opts.indexOf(document.activeElement);
+      if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        opts[(idx + 1) % opts.length]?.focus();
+      } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        opts[(idx - 1 + opts.length) % opts.length]?.focus();
+      } else if (e.key === 'Home') {
+        e.preventDefault();
+        opts[0]?.focus();
+      } else if (e.key === 'End') {
+        e.preventDefault();
+        opts[opts.length - 1]?.focus();
+      } else if (e.key === 'Tab') {
+        setOpen(false, false);
+      }
+    });
+
+    if (this._docClickSelect) document.removeEventListener('click', this._docClickSelect);
+    this._docClickSelect = (e) => {
+      if (!menu.hidden && !box.contains(e.target)) setOpen(false, false);
+    };
+    document.addEventListener('click', this._docClickSelect);
+  }
+
   template({ content, lang }) {
     const p = content.page('projets'), ui = content.data.ui, T = ui.timing, P = ui.projectPage;
     const t = (v) => (v && typeof v === 'object' ? v[lang] : v);
@@ -122,8 +185,30 @@ export class ProjetDetailView extends SubPageView {
       return this.section(s, k, T, t, img, flip, type);
     }).join('');
 
+    const switchOptions = p.projects.map((x, j) => {
+      const active = x.slug === pr.slug;
+      return `<li role="presentation"><a class="px-switch__opt${active ? ' is-active' : ''}" role="option"
+          aria-selected="${active}" href="${x.page}">
+          <i>${String(j + 1).padStart(2, '0')}</i>
+          <span>${t(x.title)}</span>
+          ${active ? '<svg class="px-switch__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>' : ''}
+        </a></li>`;
+    }).join('');
+
     return `<div class="pj px">
-      <a class="pj-back" href="projets.html">${t(ui.back)}</a>
+      <div class="px-top">
+        <a class="pj-back" href="projets.html">${t(ui.back)}</a>
+        <div class="px-tools">
+          <div class="px-switch" data-px-select>
+            <span class="px-switch__label" id="px-switch-label">${t(ui.project)}</span>
+            <button type="button" class="px-switch__btn" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="px-switch-label px-switch-current">
+              <b class="px-switch__current" id="px-switch-current">${t(pr.title)}</b>
+              <svg class="px-switch__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <ul class="px-switch__menu" role="listbox" aria-labelledby="px-switch-label" hidden>${switchOptions}</ul>
+          </div>
+        </div>
+      </div>
       <header class="pj-hero reveal">
         <span class="pj-hero__num" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
         <div class="pj-hero__top"><span class="pj-pos">P${i + 1}</span><span class="pj-meta">${t(pr.meta)}</span></div>

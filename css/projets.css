@@ -148,6 +148,40 @@ body[data-page=projets] #bg{display:none}
 /* ===== Page projet : sections pilotées par leur `type` ===== */
 .px{max-width:1180px;padding-bottom:120px}
 
+/* barre supérieure : retour + sélecteur de projet (liste déroulante personnalisée) */
+.px-top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:22px}
+.px-top .pj-back{margin:0}
+.px-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.px-switch{position:relative;display:inline-flex;align-items:center;border-radius:99px;background:var(--card);
+  border:1px solid color-mix(in srgb,var(--fg) 16%,transparent);transition:border-color .2s,box-shadow .2s}
+.px-switch:hover,.px-switch.is-open{border-color:color-mix(in srgb,var(--accent) 55%,transparent);
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 13%,transparent)}
+.px-switch__label{padding:0 4px 0 13px;font:800 9.5px system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--mut);pointer-events:none}
+.px-switch__btn{display:inline-flex;align-items:center;gap:8px;max-width:240px;padding:7px 11px 7px 4px;border:0;border-radius:99px;
+  background:transparent;color:var(--fg);font:700 12.5px system-ui,sans-serif;cursor:pointer}
+.px-switch__btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.px-switch__current{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.px-switch__chev{flex:none;width:14px;height:14px;color:var(--mut);transition:transform .2s,color .2s}
+.px-switch.is-open .px-switch__chev{transform:rotate(180deg);color:color-mix(in srgb,var(--accent) 70%,var(--fg))}
+.px-switch__menu{position:absolute;top:calc(100% + 8px);right:0;z-index:60;width:min(310px,calc(100vw - 28px));
+  max-height:min(340px,60vh);overflow:auto;margin:0;padding:6px;list-style:none;border-radius:16px;background:var(--card);
+  border:1px solid color-mix(in srgb,var(--fg) 14%,transparent);
+  box-shadow:0 26px 60px -24px #0009,0 0 0 1px color-mix(in srgb,var(--accent) 10%,transparent);
+  animation:px-pop .16s ease-out}
+.px-switch__menu[hidden]{display:none}
+@keyframes px-pop{from{opacity:0;transform:translateY(-6px) scale(.98)}to{opacity:1;transform:none}}
+.px-switch__opt{display:grid;grid-template-columns:24px minmax(0,1fr) 18px;align-items:center;gap:8px;padding:9px 10px;
+  border-radius:10px;color:var(--fg);text-decoration:none;font:600 13px/1.3 system-ui,sans-serif;
+  transition:background .15s,color .15s}
+.px-switch__opt i{font:800 10px "Sora",system-ui,sans-serif;font-style:normal;letter-spacing:.08em;color:var(--mut)}
+.px-switch__opt:hover,.px-switch__opt:focus-visible{background:color-mix(in srgb,var(--accent) 12%,transparent);outline:none}
+.px-switch__opt:focus-visible{box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--accent) 55%,transparent)}
+.px-switch__opt.is-active{background:color-mix(in srgb,var(--accent) 16%,transparent);
+  color:color-mix(in srgb,var(--accent) 70%,var(--fg))}
+.px-switch__opt.is-active i{color:inherit}
+.px-switch__check{width:16px;height:16px;color:color-mix(in srgb,var(--accent) 70%,var(--fg))}
+
 /* badge de confidentialité, sous les tags du hero */
 .px-badge{margin:16px 0 0;padding-left:14px;border-left:3px solid color-mix(in srgb,var(--accent) 65%,#fff);
   color:#9aa4b8;font:700 11px system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase}
@@ -313,6 +347,10 @@ body[data-page=projets] #bg{display:none}
   .px-sec--banner .px-fig__frame{aspect-ratio:16/9}
 }
 @media(max-width:640px){
+  .px-top{flex-wrap:wrap}
+  .px-tools{position:static}
+  .px-switch{position:relative}
+  .px-switch__menu{top:calc(100% + 6px);left:0;right:auto;width:min(310px,calc(100vw - 28px))}
   .px-sec{padding:20px 18px}
   .px-panel{padding:16px 16px 18px}
   .px-metrics>div{padding:12px 14px}
