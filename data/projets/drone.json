@@ -16,46 +16,36 @@
     { "value": "Dassault", "unit": { "fr": "CONCOURS" } },
     { "value": { "fr": "4 étudiants" }, "unit": { "fr": "travail d'équipe" } }
   ],
-  "blocks": [
-    {
-      "sector": 0,
-      "kicker": { "fr": "L'IDÉE" },
-      "title": { "fr": "Un drone VTOL" },
-      "text": {
-        "fr": "Un drone qui décolle à la verticale, conçu pour respecter le règlement du concours et obtenir un maximum de points. Nous ne partons pas réellement de zéro, une base a été travaillé pendant les années précédentes, mais nous souhaitons partir sur une base plus modulale."
+  "detail": {
+    "sections": [
+      {
+        "type": "text",
+        "sector": 0,
+        "kicker": {"fr": "L'IDÉE"},
+        "title": {"fr": "Un drone VTOL"},
+        "paras": [{"fr": "Un drone qui décolle à la verticale, conçu pour respecter le règlement du concours et obtenir un maximum de points. Nous ne partons pas réellement de zéro, une base a été travaillé pendant les années précédentes, mais nous souhaitons partir sur une base plus modulale."}]
       },
-      "visual": "drone",
-      "image": null,
-      "caption": { "fr": "Schéma de base" }
-    },
-    {
-      "sector": 0,
-      "kicker": { "fr": "Création" },
-      "title": { "fr": "Un drone VTOL modulable et facile à réparer" },
-      "text": {
-        "fr": "Dans l'idée que le développement du drone risque de créer de la casse, nous avons eu l'idée de créer un drone équipé de pièces modulables et facilement remplaçables. Nous avons donc étudié l'existant et avons conçus une maquette"
+      {
+        "type": "text",
+        "sector": 0,
+        "kicker": {"fr": "Création"},
+        "title": {"fr": "Un drone VTOL modulable et facile à réparer"},
+        "paras": [{"fr": "Dans l'idée que le développement du drone risque de créer de la casse, nous avons eu l'idée de créer un drone équipé de pièces modulables et facilement remplaçables. Nous avons donc étudié l'existant et avons conçus une maquette"}]
       },
-      "visual": "drone",
-      "image": null,
-      "caption": { "fr": "Inspiration" }
-    },
-    {
-      "sector": 1,
-      "kicker": { "fr": "Conception 3D" },
-      "title": { "fr": "Création de la structure en filament 3D" },
-      "text": { "fr": "Afin de réduire les coûts et de permettre une facilité pour le remplacement des éléments nous avons décidé de créer le prototype en impression 3D." },
-      "visual": "plan",
-      "image": null,
-      "caption": { "fr": "Schéma 3D" }
-    },
-    {
-      "sector": 1,
-      "kicker": { "fr": "Conception Logiciel/électronique" },
-      "title": { "fr": "Adaptation du code existant" },
-      "text": { "fr": "Compréhension du code actuellement présent sur les drones précédents et adaptation au nouveau design." },
-      "visual": "plan",
-      "image": null,
-      "caption": { "fr": "Structure du code" }
-    }
-  ]
+      {
+        "type": "text",
+        "sector": 1,
+        "kicker": {"fr": "Conception 3D"},
+        "title": {"fr": "Création de la structure en filament 3D"},
+        "paras": [{"fr": "Afin de réduire les coûts et de permettre une facilité pour le remplacement des éléments nous avons décidé de créer le prototype en impression 3D."}]
+      },
+      {
+        "type": "text",
+        "sector": 1,
+        "kicker": {"fr": "Conception Logiciel/électronique"},
+        "title": {"fr": "Adaptation du code existant"},
+        "paras": [{"fr": "Compréhension du code actuellement présent sur les drones précédents et adaptation au nouveau design."}]
+      }
+    ]
+  }
 }

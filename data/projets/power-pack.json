@@ -15,44 +15,40 @@
     { "value": "Powerpack", "unit": { "fr": "Système d'alimentation de secours" } },
     { "value": "Trains miniatures", "unit": { "fr": "1/60ème" } }
   ],
-  "blocks": [
-    {
-      "sector": 0,
-      "kicker": { "fr": "Comparatif" },
-      "title": { "fr": "Étude de l'éxistant" },
-      "text": {
-        "fr": "Un système embarqué permettant de limiter au maximum les coupures de tension lorsque un train rencontre un obsctable sur les rails."
+  "detail": {
+    "sections": [
+      {
+        "type": "text",
+        "sector": 0,
+        "kicker": {"fr": "Comparatif"},
+        "title": {"fr": "Étude de l'éxistant"},
+        "paras": [{"fr": "Un système embarqué permettant de limiter au maximum les coupures de tension lorsque un train rencontre un obsctable sur les rails."}],
+        "image": { "src": "assets/Images/Projets/PowerPack/PowerPack.jpg", "caption": {"fr": "Systèmes existants"} }
       },
-      "visual": "drone",
-      "image": "assets/Images/Projets/PowerPack/PowerPack.jpg",
-      "caption": { "fr": "Systèmes existants" }
-    },
-    {
-      "sector": 1,
-      "kicker": { "fr": "Programmation" },
-      "title": { "fr": "Modification du code existant" },
-      "text": { "fr": "Création d'un code à partir des composants installés par mon responsable." },
-      "visual": "plan",
-      "image": "assets/Images/Projets/PowerPack/StayAlive.png",
-      "caption": { "fr": "Prototype de PowerPack" }
-    },
-    {
-      "sector": 2,
-      "kicker": { "fr": "Mise en conditions réelles" },
-      "title": { "fr": "Mise en marche du train" },
-      "text": { "fr": "Mise en circulation d'un train miniature équipé du système d'alimentation de secours et mise en place de tests." },
-      "visual": "plan",
-      "image": "assets/Images/Projets/PowerPack/TrainProto.png",
-      "caption": { "fr": "Train prototype" }
-    },
-    {
-      "sector": 3,
-      "kicker": { "fr": "Évolutions" },
-      "title": { "fr": "Mise en vente du système" },
-      "text": { "fr": "La suite de ce projet est de créer un système compatible avec différents trains avec différents types de fonctionnement pour ensuite pouvoir le mettre en vente." },
-      "visual": "plan",
-      "image": "assets/Images/Projets/PowerPack/SiteHFR.png",
-      "caption": { "fr": "Site de vente HFR160" }
-    }
-  ]
+      {
+        "type": "text",
+        "sector": 1,
+        "kicker": {"fr": "Programmation"},
+        "title": {"fr": "Modification du code existant"},
+        "paras": [{"fr": "Création d'un code à partir des composants installés par mon responsable."}],
+        "image": { "src": "assets/Images/Projets/PowerPack/StayAlive.png", "caption": {"fr": "Prototype de PowerPack"} }
+      },
+      {
+        "type": "text",
+        "sector": 2,
+        "kicker": {"fr": "Mise en conditions réelles"},
+        "title": {"fr": "Mise en marche du train"},
+        "paras": [{"fr": "Mise en circulation d'un train miniature équipé du système d'alimentation de secours et mise en place de tests."}],
+        "image": { "src": "assets/Images/Projets/PowerPack/TrainProto.png", "caption": {"fr": "Train prototype"} }
+      },
+      {
+        "type": "text",
+        "sector": 3,
+        "kicker": {"fr": "Évolutions"},
+        "title": {"fr": "Mise en vente du système"},
+        "paras": [{"fr": "La suite de ce projet est de créer un système compatible avec différents trains avec différents types de fonctionnement pour ensuite pouvoir le mettre en vente."}],
+        "image": { "src": "assets/Images/Projets/PowerPack/SiteHFR.png", "caption": {"fr": "Site de vente HFR160"} }
+      }
+    ]
+  }
 }

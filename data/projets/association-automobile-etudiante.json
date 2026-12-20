@@ -16,15 +16,16 @@
     { "value": { "fr": "Automobile"}, "unit": { "fr": "Sport automobile" } },
     { "value": { "fr": "Tous les horizons" }, "unit": { "fr": "Étudiants dans tous les domaines" } }
   ],
-  "blocks": [{
-      "sector": 0,
-      "kicker": { "fr": "L'IDÉE" },
-      "title": { "fr": "Association étudiante" },
-      "text": {
-        "fr": "L'objectif principal de cette association est de regrouper des étuidiants passionnés d'automobile provenant de tous les horizons afin de leur offrir une expérience dans le sport automobile."
-      },
-      "visual": "Logo ERA",
-      "image": "assets/Images/Projets/ERA/LogoERAVectoriel.svg",
-      "caption": { "fr": "Logo" }
-    }]
+  "detail": {
+    "sections": [
+      {
+        "type": "text",
+        "sector": 0,
+        "kicker": {"fr": "L'IDÉE"},
+        "title": {"fr": "Association étudiante"},
+        "paras": [{"fr": "L'objectif principal de cette association est de regrouper des étuidiants passionnés d'automobile provenant de tous les horizons afin de leur offrir une expérience dans le sport automobile."}],
+        "image": { "src": "assets/Images/Projets/ERA/LogoERAVectoriel.svg", "caption": {"fr": "Logo"} }
+      }
+    ]
+  }
 }

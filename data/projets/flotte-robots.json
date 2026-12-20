@@ -17,48 +17,42 @@
     { "value": { "fr": "MAÎTRE-ESCLAVE" }, "unit": { "fr": "ET SUIVEUR" } },
     { "value": { "fr": "4 Étudiants" }, "unit": { "fr": "Travail d'équipe" } }
   ],
-  "blocks": [
-    {
-      "sector": 0,
-      "kicker": { "fr": "Répartition des tâches" },
-      "title": { "fr": "Des étudiants de formations différentes" },
-      "text": { "fr": "Une équipe de 4 étudiants, dont un étudiant qui n'étudie pas l'informatique" },
-      "visual": "robot",
-      "image": "assets/Images/Projets/FlotteRobot/FlotteRobot.png",
-      "caption": { "fr": "La flotte" }
-    },
-    {
-      "sector": 1,
-      "kicker": { "fr": "CONTEXTE" },
-      "title": { "fr": "Une flotte de robots" },
-      "text": { "fr": "3 robots connectés via Miros, avec une interface mobile. L'objectif les faire se suivre selon différents modes de suivi." },
-      "visual": "robot",
-      "image": "assets/Images/Projets/FlotteRobot/MapFlotte.png",
-      "caption": { "fr": "Map réalisée par le maître" }
-    },
-    {
-      "sector": 2,
-      "kicker": { "fr": "Documentation" },
-      "title": { "fr": "Réalisation d'un rapport" },
-      "text": {
-        "fr": "Afin d'aider les futurs étudiants à comprendre le projet et à le reprendre, nous avons réalisé un rapport détaillant le fonctionnement de la flotte de robots."
+  "detail": {
+    "sections": [
+      {
+        "type": "text",
+        "sector": 0,
+        "kicker": {"fr": "Répartition des tâches"},
+        "title": {"fr": "Des étudiants de formations différentes"},
+        "paras": [{"fr": "Une équipe de 4 étudiants, dont un étudiant qui n'étudie pas l'informatique"}],
+        "image": { "src": "assets/Images/Projets/FlotteRobot/FlotteRobot.png", "caption": {"fr": "La flotte"} }
       },
-      "visual": "robot",
-      "image": "assets/Images/Projets/FlotteRobot/DeplacementRobot.png",
-      "caption": { "fr": "Mode de déplacement d'un robot" }
-    },
-    {
-      "sector": 3,
-      "kicker": { "fr": "Limites de notre réalisation" },
-      "title": { "fr": "Problèmes rencontrés" },
-      "text": {
-        "fr": "Des soucis côté Miros, des mouvements parasites des esclaves et un mode suiveur incomplet. Le système ROS qui permet le déplacement des robots n'est pas encore assé étudié ."
+      {
+        "type": "text",
+        "sector": 1,
+        "kicker": {"fr": "CONTEXTE"},
+        "title": {"fr": "Une flotte de robots"},
+        "paras": [{"fr": "3 robots connectés via Miros, avec une interface mobile. L'objectif les faire se suivre selon différents modes de suivi."}],
+        "image": { "src": "assets/Images/Projets/FlotteRobot/MapFlotte.png", "caption": {"fr": "Map réalisée par le maître"} }
       },
-      "visual": "robot",
-      "image": "assets/Images/Projets/FlotteRobot/ROS.png",
-      "caption": { "fr": "Ce qu'il reste à améliorer" }
-    }
-  ],
+      {
+        "type": "text",
+        "sector": 2,
+        "kicker": {"fr": "Documentation"},
+        "title": {"fr": "Réalisation d'un rapport"},
+        "paras": [{"fr": "Afin d'aider les futurs étudiants à comprendre le projet et à le reprendre, nous avons réalisé un rapport détaillant le fonctionnement de la flotte de robots."}],
+        "image": { "src": "assets/Images/Projets/FlotteRobot/DeplacementRobot.png", "caption": {"fr": "Mode de déplacement d'un robot"} }
+      },
+      {
+        "type": "text",
+        "sector": 3,
+        "kicker": {"fr": "Limites de notre réalisation"},
+        "title": {"fr": "Problèmes rencontrés"},
+        "paras": [{"fr": "Des soucis côté Miros, des mouvements parasites des esclaves et un mode suiveur incomplet. Le système ROS qui permet le déplacement des robots n'est pas encore assé étudié ."}],
+        "image": { "src": "assets/Images/Projets/FlotteRobot/ROS.png", "caption": {"fr": "Ce qu'il reste à améliorer"} }
+      }
+    ]
+  },
   "report": {
     "file": "assets/Documents/Projets/RapportFlotteRobotique.pdf",
     "title": { "fr": "Document technique de la flotte de robots" },

@@ -19,50 +19,42 @@
     { "value": "SPI", "unit": { "fr": "LIAISON AVEC LA BASE" } },
     { "value": "SK6812", "unit": { "fr": "SHIFT LIGHTS" } }
   ],
-  "blocks": [
-    {
-      "sector": 0,
-      "kicker": { "fr": "L'IDÉE" },
-      "title": { "fr": "Un volant sur mesure" },
-      "text": {
-        "fr": "L'idée : un complément au volant d'entrée de gamme de chez Fanatec afin d'avoir pour un prix abordable un volant de GT."
+  "detail": {
+    "sections": [
+      {
+        "type": "text",
+        "sector": 0,
+        "kicker": {"fr": "L'IDÉE"},
+        "title": {"fr": "Un volant sur mesure"},
+        "paras": [{"fr": "L'idée : un complément au volant d'entrée de gamme de chez Fanatec afin d'avoir pour un prix abordable un volant de GT."}],
+        "image": { "src": "assets/Images/Projets/VolantSim/VolantFanatec.png", "caption": {"fr": "Le volant, vu de face"} }
       },
-      "visual": "wheel",
-      "image": "assets/Images/Projets/VolantSim/VolantFanatec.png",
-      "caption": { "fr": "Le volant, vu de face" }
-    },
-    {
-      "sector": 0,
-      "kicker": { "fr": "ÉLECTRONIQUE" },
-      "title": { "fr": "La carte électronique" },
-      "text": {
-        "fr": "Un ATmega328P joue l'esclave SPI face à la base. Un CH340C gère la programmation en USB-C et un ruban SK6812 affiche les shift lights."
+      {
+        "type": "text",
+        "sector": 0,
+        "kicker": {"fr": "ÉLECTRONIQUE"},
+        "title": {"fr": "La carte électronique"},
+        "paras": [{"fr": "Un ATmega328P joue l'esclave SPI face à la base. Un CH340C gère la programmation en USB-C et un ruban SK6812 affiche les shift lights."}],
+        "image": { "src": "assets/Images/Projets/VolantSim/SchemaPCB.png", "caption": {"fr": "Schéma KiCad, corrigé étape par étape"} }
       },
-      "visual": "pcb",
-      "image": "assets/Images/Projets/VolantSim/SchemaPCB.png",
-      "caption": { "fr": "Schéma KiCad, corrigé étape par étape" }
-    },
-    {
-      "sector": 1,
-      "kicker": { "fr": "COMPOSANTS" },
-      "title": { "fr": "Pensée pour la soudure" },
-      "text": {
-        "fr": "Composants traversants, connecteurs JST-XH horizontaux, trous de fixation M3 : tout se soude à la main."
+      {
+        "type": "text",
+        "sector": 1,
+        "kicker": {"fr": "COMPOSANTS"},
+        "title": {"fr": "Pensée pour la soudure"},
+        "paras": [{"fr": "Composants traversants, connecteurs JST-XH horizontaux, trous de fixation M3 : tout se soude à la main."}],
+        "image": { "src": "assets/Images/Projets/VolantSim/CartePCB.png", "caption": {"fr": "Composants et connectique"} }
       },
-      "visual": "chip",
-      "image": "assets/Images/Projets/VolantSim/CartePCB.png",
-      "caption": { "fr": "Composants et connectique" }
-    },
-    {
-      "sector": 1,
-      "kicker": { "fr": "MÉCANIQUE" },
-      "title": { "fr": "Un boîtier imprimé en 3D" },
-      "text": { "fr": "Le boîtier, imprimé en 3D, permet de mettre la carte d'origine et la nouvelle carte ensemble tout en étant centré sur la base." },
-      "visual": "box",
-      "image": "assets/Images/Projets/VolantSim/Modelisation.png",
-      "caption": { "fr": "Le boîtier" }
-    }
-  ],
+      {
+        "type": "text",
+        "sector": 1,
+        "kicker": {"fr": "MÉCANIQUE"},
+        "title": {"fr": "Un boîtier imprimé en 3D"},
+        "paras": [{"fr": "Le boîtier, imprimé en 3D, permet de mettre la carte d'origine et la nouvelle carte ensemble tout en étant centré sur la base."}],
+        "image": { "src": "assets/Images/Projets/VolantSim/Modelisation.png", "caption": {"fr": "Le boîtier"} }
+      }
+    ]
+  },
   "report": {
     "file": "assets/Documents/Projets/CdCFVolantSimu.pdf",
     "title": { "fr": "Rapport technique du volant" },
